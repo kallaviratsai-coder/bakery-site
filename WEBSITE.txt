@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Golden Whisk | Artisan Bakery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;600&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=1600');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-[#faf9f6] text-gray-800">
+
+    <nav class="flex justify-between items-center px-10 py-6 bg-white shadow-sm sticky top-0 z-50">
+        <div class="text-2xl font-bold tracking-tighter text-amber-800">THE GOLDEN WHISK</div>
+        <div class="space-x-8 font-medium">
+            <a href="#menu" class="hover:text-amber-600 transition">Menu</a>
+            <a href="#about" class="hover:text-amber-600 transition">Our Story</a>
+            <a href="#contact" class="hover:text-amber-600 transition">Contact</a>
+            <a href="#" class="bg-amber-800 text-white px-5 py-2 rounded-full hover:bg-amber-900 transition">Order Now</a>
+        </div>
+    </nav>
+
+    <header class="hero-bg h-[80vh] flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h1 class="text-5xl md:text-7xl mb-4">Baked with Heart.</h1>
+            <p class="text-xl md:text-2xl font-light mb-8 italic">Artisan sourdough and pastries delivered fresh to your door.</p>
+            <a href="#menu" class="bg-white text-amber-900 px-8 py-3 rounded-full font-semibold text-lg hover:bg-amber-50 transition">View Today's Bake</a>
+        </div>
+    </header>
+
+    <section id="menu" class="max-w-6xl mx-auto py-20 px-6">
+        <h2 class="text-4xl text-center mb-12">On the Counter</h2>
+        <div class="grid md:grid-cols-3 gap-10">
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden rounded-lg mb-4">
+                    <img src="https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&q=80&w=600" alt="Croissant" class="group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-xl font-bold">Butter Croissant</h3>
+                <p class="text-gray-600">3.50</p>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden rounded-lg mb-4">
+                    <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&q=80&w=600" alt="Sourdough" class="group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-xl font-bold">Wild Yeast Sourdough</h3>
+                <p class="text-gray-600">8.00</p>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden rounded-lg mb-4">
+                    <img src="https://images.unsplash.com/photo-1481391243133-f96216d55422?auto=format&fit=crop&q=80&w=600" alt="Pastry" class="group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-xl font-bold">Seasonal Fruit Tart</h3>
+                <p class="text-gray-600">5.50</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-stone-100 py-20 px-6">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <h2 class="text-4xl mb-6">Our Philosophy</h2>
+                <p class="text-lg leading-relaxed text-gray-700">
+                    We believe in the slow way. No shortcuts, no additives. Just organic flour, filtered water, sea salt, and time.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-[#1a1a1a] text-white py-16 px-6 text-center">
+        <p class="text-gray-400">&copy; 2026 The Golden Whisk Bakery.</p>
+    </footer>
+
+</body>
+</html>
+Part 2: The Handoff Instructions
+Copy and paste this message to your buyer when you send them the file.
+
